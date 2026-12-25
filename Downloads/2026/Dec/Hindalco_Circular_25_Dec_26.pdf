@@ -1,0 +1,825 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <!-- Required meta tags -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+   
+    <!-- Favicons -->
+    <link rel="shortcut icon" type="image/x-icon" href="/favicon.ico">
+
+    <link async href="/favicon.ico" rel="shortcut icon" />
+
+
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="/assets/css/bootstrap.min.css" />
+
+    <!-- Included CSS -->
+   
+
+    <!-- Common CSS -->
+    
+    <link rel="stylesheet" href="/assets/css/search-header.css" />
+    <link rel="stylesheet" href="/assets/css/page-loader.css" />
+
+    <!-- Included CSS -->
+
+    <link rel="stylesheet" href="/assets/css/bootstrap-datepicker.css" />
+
+    <!-- Included CSS -->
+    <link rel="stylesheet" href="/assets/css/style.css" />
+    <link rel="stylesheet" href="/assets/css/media.css" />
+
+    
+
+    <!-- Common modernizr Js -->
+    <script type="text/javascript" src="/assets/js/modernizr-custom.js"></script>
+
+
+    <link rel="stylesheet" href="/assets/css/hindalco-header.css?v=20261223k" />
+    <link rel="stylesheet" href="/assets/css/hindalco-footer.css" />
+
+    <script nonce="hvmQGg3790usmHBVJQKmXA==">
+        (function (w, d, s, l, i) {
+            w[l] = w[l] || []; w[l].push({
+                'gtm.start':
+                new Date().getTime(), event: 'gtm.js'
+            }); var f = d.getElementsByTagName(s)[0],
+            j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+            'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-TWZTL3ZP');</script>
+
+</head>
+
+
+<body>
+
+    <noscript>
+        <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TWZTL3ZP" height="0" width="0" style="display:none;visibility:hidden"></iframe>
+    </noscript>
+
+    <section id="page-container">
+        <!-- Header -->
+        
+
+
+
+
+
+<!-- Icons sprite for new header -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" /></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6" /></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6" /></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></symbol>
+    <symbol id="i-ext" viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9" /></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" /><path d="M20 20l-3.5-3.5" /></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" /></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" /></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2" /><path d="M8 11V7a4 4 0 018 0v4" /></symbol>
+</svg>
+
+<!--================================
+HEADER NEW START
+=================================-->
+<header class="hd" id="hd"
+        data-asset-base=""
+        data-max-columns="3"
+        data-logo-src="/Upload/Images/thumbnail/logo.webp"
+        data-logo-alt=""
+        data-logo-url="/"
+        data-top-tagline="">
+
+    <div class="hd-source" hidden>
+        <ul data-menu="top">
+                <li  >
+                        <a href="/work-with-us">Work with us</a>
+                                            <ul>
+                                <li >
+                                        <a href="/work-with-us/life-at-hindalco">Life @ Hindalco</a>
+                                </li>
+                                <li >
+                                        <a href="/work-with-us/diversity">Diversity</a>
+                                </li>
+                                <li >
+                                        <a href="/work-with-us/people-stories">People Stories</a>
+                                </li>
+                        </ul>
+                </li>
+                <li  >
+                        <a href="/media">Media</a>
+                                            <ul>
+                                <li >
+                                        <a href="/media/press-releases">Press release</a>
+                                </li>
+                                <li >
+                                        <a href="/media/stories">Stories</a>
+                                </li>
+                                <li >
+                                        <a href="/media/media-kit">Media kit</a>
+                                </li>
+                        </ul>
+                </li>
+                <li  data-icon="lock"   data-new-tab="true" >
+                        <a href="https://hilweb.adityabirla.com/hilcrm/" target="_blank" rel="noopener">CRM</a>
+                                    </li>
+        </ul>
+
+        <ul data-menu="main">
+                <li  data-tagline="Who we are and how we work"                      data-desc="Hindalco is a global leader in aluminium and copper production, with a rapidly growing presence in the downstream value-added segment."                      data-image="/Upload/Images/thumbnail/thumbnail-about-us.webp"                     >
+                        <a href="/about-us">About us</a>
+                                            <ul>
+                                    <li                                          data-group="Company"                                         >
+                                            <a href="/about-us">Overview</a>
+                                    </li>
+                                    <li                                          data-group="Company"                                         >
+                                            <a href="/about-us/vision-mission-and-values">Vision, Mission and Values</a>
+                                    </li>
+                                    <li                                          data-group="How we work"                                         >
+                                            <a href="/about-us/manufacturing">Manufacturing</a>
+                                    </li>
+                                    <li                                          data-group="How we work"                                         >
+                                            <a href="/about-us/operations">Operations</a>
+                                    </li>
+                                    <li                                          data-group="How we work"                                         >
+                                            <a href="/about-us/innovation">Innovation</a>
+                                    </li>
+                                    <li                                          data-group="Company"                                         >
+                                            <a href="/about-us/leadership">Leadership</a>
+                                    </li>
+                                    <li                                          data-group="Company"                                         >
+                                            <a href="/about-us/legacy">Legacy</a>
+                                    </li>
+                                    <li                                          data-group="Recognition"                                         >
+                                            <a href="/about-us/awards-accreditations">Awards and Accreditations</a>
+                                    </li>
+                                    <li                                          data-group="Recognition"                                         >
+                                            <a href="/about-us/certifications">Certifications</a>
+                                    </li>
+                        </ul>
+                </li>
+                <li  data-tagline="Aluminium, copper and specialty alumina"                      data-desc="Hindalco operates within three primary business verticals - aluminium, copper, and chemicals."                      data-image="/Upload/Images/thumbnail/thumbnail-business.webp"                     >
+                        <a href="/businesses">Businesses</a>
+                                            <ul>
+        <li                                     >
+                <a href="/businesses">Overview</a>
+                    </li>
+        <li                                     >
+                <a href="/businesses/aluminium">Aluminium</a>
+                            <ul>
+                            <li                                     >
+                <a href="/businesses/aluminium">Overview</a>
+                    </li>
+        <li                                     >
+                <a href="/businesses/aluminium/primary-aluminium">Primary Aluminium</a>
+                    </li>
+        <li                                     >
+                <a href="/businesses/aluminium/flat-rolled-products">Flat Rolled Products</a>
+                    </li>
+        <li                                     >
+                <a href="/businesses/aluminium/extrusions">Extrusions</a>
+                    </li>
+        <li                                     >
+                <a href="/businesses/aluminium/foil-and-packaging">Foils</a>
+                    </li>
+
+                </ul>
+        </li>
+        <li                                     >
+                <a href="/businesses/copper">Copper</a>
+                            <ul>
+                            <li                                     >
+                <a href="/businesses/copper">Overview</a>
+                    </li>
+        <li                                     >
+                <a href="/businesses/copper/rods">Rods</a>
+                    </li>
+        <li                                     >
+                <a href="/businesses/copper/cathodes">Cathodes</a>
+                    </li>
+        <li                                     >
+                <a href="/businesses/copper/precious-metals">Precious metals</a>
+                    </li>
+        <li                                     >
+                <a href="/businesses/copper/copper-igt-tubes">Inner Groove Tubes</a>
+                    </li>
+        <li                                     >
+                <a href="/businesses/copper/recycled-rods">Recycling</a>
+                    </li>
+        <li                                     >
+                <a href="/businesses/copper/wire-rods">Wire Rods</a>
+                    </li>
+        <li                                     >
+                <a href="/businesses/copper/alloy-rods">Alloy rods</a>
+                    </li>
+
+                </ul>
+        </li>
+        <li                                     >
+                <a href="/businesses/specialty-alumina">Specialty Alumina</a>
+                            <ul>
+                            <li                                     >
+                <a href="/businesses/specialty-alumina">Overview</a>
+                    </li>
+        <li                                     >
+                <a href="/businesses/specialty-alumina/refractory-solutions">Refractory Solutions</a>
+                    </li>
+        <li                                     >
+                <a href="/businesses/specialty-alumina/ceramic-solutions">Ceramic Solutions</a>
+                    </li>
+        <li                                     >
+                <a href="/businesses/specialty-alumina/polishing-solutions">Polishing Solutions</a>
+                    </li>
+        <li                                     >
+                <a href="/businesses/specialty-alumina/battery-solutions">Battery Solutions</a>
+                    </li>
+        <li                                     >
+                <a href="/businesses/aspecialty-alumina/water-treatment-solutions">Water Treatment Solutions</a>
+                    </li>
+        <li                                     >
+                <a href="/businesses/specialty-alumina/flame-retardant-solutions">Flame Retardant Solutions</a>
+                    </li>
+
+                </ul>
+        </li>
+                        </ul>
+                </li>
+                <li  data-tagline="Solutions for the sectors we serve"                      data-desc="Our products and applications cater to varied global markets, from packaging and pharmaceuticals to automotive and aerospace."                      data-image="/Upload/Images/thumbnail/industries-menu-thumbnail.webp"                     >
+                        <a href="/industries">Industries We Serve</a>
+                                            <ul>
+                                    <li                                          data-group="Energy and infrastructure"                                         >
+                                            <a href="/industries">Overview</a>
+                                    </li>
+                                    <li                                          data-group="Energy and infrastructure"                                         >
+                                            <a href="/industries/building-and-construction">Building and Construction Solutions</a>
+                                    </li>
+                                    <li                                          data-group="Energy and infrastructure"                                         >
+                                            <a href="/industries/batteries-and-renewable-energy">Battery and Renewable Energy Solutions</a>
+                                    </li>
+                                    <li                                          data-group="Mobility and defence"                                         >
+                                            <a href="/industries/commercial-transport">Commercial Transport</a>
+                                    </li>
+                                    <li                                          data-group="Consumer and circularity"                                         >
+                                            <a href="/industries/consumer-durables">Consumer Durables and Electronics</a>
+                                    </li>
+                                    <li                                          data-group="Consumer and circularity"                                         >
+                                            <a href="/industries/circularity-solution">Circularity Solution</a>
+                                    </li>
+                                    <li                                          data-group="Mobility and defence"                                         >
+                                            <a href="/industries/defence">Defence</a>
+                                    </li>
+                                    <li                                          data-group="Energy and infrastructure"                                         >
+                                            <a href="/industries/electrical-power">Electrical and Power</a>
+                                    </li>
+                                    <li                                          data-group="Energy and infrastructure"                                         >
+                                            <a href="/industries/industrial-machinery">Industrial Machinery</a>
+                                    </li>
+                                    <li                                          data-group="Consumer and circularity"                                         >
+                                            <a href="/industries/home-solutions">Home Solutions</a>
+                                    </li>
+                                    <li                                          data-group="Consumer and circularity"                                         >
+                                            <a href="/industries/packaging">Packaging</a>
+                                    </li>
+                                    <li                                          data-group="Mobility and defence"                                         >
+                                            <a href="/industries/personal-mobility">Personal Mobility</a>
+                                    </li>
+                        </ul>
+                </li>
+                <li  data-tagline="Built on technological excellence"                      data-desc="Our brands stand as a testament to our technological excellence, delivering superior quality and reliability."                      data-image="/Upload/Images/thumbnail/brand-menu-thumbnail.webp"                     >
+                        <a href="/our-brands">Our Brands</a>
+                                            <ul>
+                                    <li                                                                                 >
+                                            <a href="/our-brands">Overview</a>
+                                    </li>
+                                    <li                                                                                 >
+                                            <a href="/our-brands/priztec">Hindalco PrizTec</a>
+                                    </li>
+                                    <li                                                                                 >
+                                            <a href="/our-brands/ecoedge-c">Hindalco Ecoedge C</a>
+                                    </li>
+                                    <li                                                                                 >
+                                            <a href="/our-brands/ecoedge-g">Hindalco Ecoedge G</a>
+                                    </li>
+                                    <li                                                                                 >
+                                            <a href="/our-brands/everlast">Hindalco Everlast</a>
+                                    </li>
+                                    <li                                                                                 >
+                                            <a href="/our-brands/eternia">Eternia</a>
+                                    </li>
+                                    <li                                                                                 >
+                                            <a href="/our-brands/freshwrapp">Freshwrapp</a>
+                                    </li>
+                                    <li                                                                                 >
+                                            <a href="/our-brands/fusalox">FUSALOX™</a>
+                                    </li>
+                                    <li                                                                                 >
+                                            <a href="/our-brands/totalis">Totalis</a>
+                                    </li>
+                        </ul>
+                </li>
+                <li  data-tagline="Zero carbon, zero waste, water positive"                      data-desc="Hindalco is firmly committed to sustainable business practices and continually strives to minimise its environmental impact at every stage of the value chain."                      data-image="/Upload/Images/thumbnail/thumbnail-menu-sustainability.webp"                     >
+                        <a href="/sustainability">Sustainability</a>
+                                            <ul>
+        <li                                     >
+                <a href="/sustainability">Overview</a>
+                    </li>
+        <li                                     >
+                <a href="/sustainability/planet">Planet</a>
+                            <ul>
+                            <li                                     >
+                <a href="/sustainability/planet">Overview</a>
+                    </li>
+        <li                                     >
+                <a href="/sustainability/planet/sustainable-operations">Sustainable Operations</a>
+                    </li>
+        <li                                     >
+                <a href="/sustainability/planet/tailings-management">Tailings Management</a>
+                    </li>
+        <li                                     >
+                <a href="/sustainability/planet/sustainable-mining">Sustainable mining</a>
+                    </li>
+        <li                                     >
+                <a href="/sustainability/planet/hindalco-commitment-ungc">UNGC Commitment</a>
+                    </li>
+
+                </ul>
+        </li>
+        <li                                     >
+                <a href="/sustainability/people">People</a>
+                            <ul>
+                            <li                                     >
+                <a href="/sustainability/people">Overview</a>
+                    </li>
+        <li                                     >
+                <a href="/sustainability/people/community">Community</a>
+                    </li>
+
+                </ul>
+        </li>
+        <li                                     >
+                <a href="/sustainability/corporate-social-responsibility">CSR</a>
+                    </li>
+        <li                                     >
+                <a href="/sustainability/policies">Policies</a>
+                    </li>
+        <li                                     >
+                <a href="/sustainability/regulatory-compliances">Regulatory Compliances</a>
+                    </li>
+        <li                                     >
+                <a href="/sustainability/esg-profile">ESG Profile</a>
+                    </li>
+        <li                                     >
+                <a href="/sustainability/sustainability-reports">Sustainability Reports</a>
+                    </li>
+                        </ul>
+                </li>
+                <li  data-tagline="Results, reports and shareholder services"                      data-desc="Hindalco&#39;s 65-year-old legacy, coupled with its commitment to continuous innovation, positions it as a promising company for investors seeking long-term value."                      data-image="/Upload/Images/thumbnail/thumbnail-investor.webp"                     >
+                        <a href="/investors">Investors</a>
+                                            <ul>
+        <li                                     >
+                <a href="/investors">Overview</a>
+                    </li>
+        <li                                     >
+                <a href="#">Financial Performance</a>
+                            <ul>
+                            <li                                     >
+                <a href="/investors/financial-performance/financial-highlights">Financial Highlights</a>
+                    </li>
+        <li                                     >
+                <a href="/investors/financial-performance/results-reports-presentations">Results, Reports and Presentations</a>
+                    </li>
+        <li                                     >
+                <a href="/investors/financial-performance/credit-rating">Credit Ratings</a>
+                    </li>
+
+                </ul>
+        </li>
+        <li                                     >
+                <a href="#">Integrated Report</a>
+                            <ul>
+                            <li                                     >
+                <a href="/investors/integrated-report/annual-reports">Integrated Report/Annual Report</a>
+                    </li>
+        <li                                     >
+                <a href="/investors/integrated-report/subsidiary-financial-reports">Subsidiary Financial Reports</a>
+                    </li>
+
+                </ul>
+        </li>
+        <li                                     >
+                <a href="#">Investors Centre</a>
+                            <ul>
+                            <li                                     >
+                <a href="/investors/investors-centre/investor-day">Investor Day</a>
+                    </li>
+        <li                                     >
+                <a href="/investors/investors-centre/growth-strategy">Growth Strategy</a>
+                    </li>
+        <li                                     >
+                <a href="/investors/investors-centre/analyst-coverage">Analyst Coverage</a>
+                    </li>
+        <li                                     >
+                <a href="/investors/investors-centre/schedule-analysts-Institutional-investors-meet">Schedule of Analyst/Institutional Investor Meet</a>
+                    </li>
+
+                </ul>
+        </li>
+        <li                                     >
+                <a href="#">Shareholder Centre</a>
+                            <ul>
+                            <li                                     >
+                <a href="/investors/shareholder-centre/listing-details">Listing Details</a>
+                    </li>
+        <li                                     >
+                <a href="/investors/shareholder-centre/debentures">Debenture Trustee</a>
+                    </li>
+        <li                                     >
+                <a href="/investors/shareholder-centre/registrar-share-transfer-agents">Registrar and Share Transfer Agents</a>
+                    </li>
+        <li                                     >
+                <a href="#">Dividend</a>
+                            <ul>
+                            <li                                     >
+                <a href="/investors/shareholder-centre/dividend/unclaimed-dividend">Unclaimed Dividend</a>
+                    </li>
+        <li                                     >
+                <a href="https://www.hindalco.com/investors/details-of-unclaimed-dividend-for-previous-seven-financial-years">Details of Unclaimed Dividend for previous seven Financial Years</a>
+                    </li>
+        <li                                     >
+                <a href="/investors/shareholder-centre/dividend/equity-shares-details">Unclaimed Shares</a>
+                    </li>
+        <li                                     >
+                <a href="/investors/tds-on-dividend">TDS on dividend</a>
+                    </li>
+        <li                                      data-new-tab="true" >
+                <a href="/Upload/PDF/hindalco-iepf-notice.pdf" target="_blank" rel="noopener">IEPF Notice</a>
+                    </li>
+
+                </ul>
+        </li>
+        <li                                     >
+                <a href="/investors/shareholder-centre/online-dispute-resolution">Online Dispute Resolution (ODR)</a>
+                    </li>
+        <li                                     >
+                <a href="/contact-us/contact-addresses#investor">Communication to Shareholders</a>
+                    </li>
+        <li                                     >
+                <a href="/investors/shareholder-centre/forms">Forms</a>
+                    </li>
+        <li                                     >
+                <a href="/investors/shareholder-centre/faqs">FAQs</a>
+                    </li>
+        <li                                     >
+                <a href="/investors/share-price-data">Share Price Data</a>
+                    </li>
+        <li                                      data-new-tab="true" >
+                <a href="/upload/pdf/saksham-niveshak-communication-shareholders.pdf" target="_blank" rel="noopener">100 Days Campaign – Saksham Niveshak.</a>
+                    </li>
+
+                </ul>
+        </li>
+        <li                                     >
+                <a href="#">Corporate Governance</a>
+                            <ul>
+                            <li                                     >
+                <a href="/investors/corporate-governance#Policies">Policies</a>
+                    </li>
+        <li                                     >
+                <a href="/investors/corporate-governance#Committee-Charters">Committee Charters</a>
+                    </li>
+        <li                                     >
+                <a href="/investors/corporate-governance#Code-of-Conduct">Code of Conduct</a>
+                    </li>
+        <li                                     >
+                <a href="/investors/corporate-governance/meetings">Meeting</a>
+                            <ul>
+                            <li                                     >
+                <a href="/investors/corporate-governance/meetings#board_meeting">Board Meeting</a>
+                    </li>
+        <li                                     >
+                <a href="/investors/corporate-governance/meetings#general_meeting">General Meeting</a>
+                    </li>
+        <li                                     >
+                <a href="/investors/corporate-governance/meetings#postal_ballot">Postal Ballot</a>
+                    </li>
+
+                </ul>
+        </li>
+        <li                                     >
+                <a href="/investors/corporate-governance/stock-exchange-compliances">Stock Exchange Compliances</a>
+                            <ul>
+                            <li                                     >
+                <a href="/investors/corporate-governance/stock-exchange-compliances/corporate-governance-reports">Corporate Governance Reports</a>
+                    </li>
+        <li                                     >
+                <a href="/investors/corporate-governance/stock-exchange-compliances/shareholding-pattern">Shareholding Pattern</a>
+                    </li>
+        <li                                     >
+                <a href="/investors/corporate-governance/stock-exchange-compliances/investor-grievance-complaint">Investor Grievance Complaint</a>
+                    </li>
+
+                </ul>
+        </li>
+
+                </ul>
+        </li>
+        <li                                     >
+                <a href="/investors/corporate-governance/disclosures-regulation-46-and-62-sebi-lodr-reg-2015">Disclosures under Regulation 46 and 62 of SEBI</a>
+                    </li>
+        <li                                     >
+                <a href="/investors/annual-general-meeting-2026">Annual General Meeting 2026</a>
+                    </li>
+                        </ul>
+                </li>
+                <li  data-tagline="Media, investor, sales and career queries"                      data-desc="Contact Hindalco for queries related to media, investor relations, sales, or career opportunities."                      data-image="/Upload/Images/thumbnail/contact-us-thumbnail-menu.webp"                     >
+                        <a href="/contact-us">Contact</a>
+                                            <ul>
+                                    <li                                          data-group="Head office"                                         >
+                                            <a href="/contact-us">Overview</a>
+                                    </li>
+                                    <li                                          data-group="Write to us"                                         >
+                                            <a href="/contact-us#write-to-us-form">Enquiry Form</a>
+                                    </li>
+                                    <li                                          data-group="Find us"                                         >
+                                            <a href="/contact-us/contact-addresses">Contact Information</a>
+                                    </li>
+                        </ul>
+                </li>
+        </ul>
+    </div>
+</header>
+
+<div class="scrim" id="scrim"></div>
+<div class="so" id="so" role="dialog" aria-modal="true" aria-label="Search"></div>
+<!--================================
+HEADER NEW END
+================================-->
+
+        <!-- End Header -->
+
+        <div class="viewport">
+            <div id="scroll-container" class="scroll-container">
+                <!--============= header div end here ==========-->
+                
+
+
+
+
+
+<!-- 404 content end here -->
+<section id="content">
+    <!--Location-->
+    <section id="loaction">
+            <!--TITLE-->
+            <section class="main-content without-masthead error-section" id="error-page">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 text-center">
+                            <h2 class="after-none d-block">404</h2>
+                            <h3 class="after-none d-block">PAGE NOT FOUND</h3>
+                            <p class="text">
+                                The page requested couldn't be found.<br> This could be a
+                                spelling error in the url or a removed page.
+                            </p>
+
+                           
+                            <a class="readmore" href="/" target="_self">
+                                <span>Go to the home page <img src="/assets/images/right-arrow-svg-white.svg"></span>
+                            </a>
+
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!--TITLE END-->
+
+
+        <!--BRANDS LIST END-->
+    </section>
+    <!--Our brands End-->
+
+
+</section>
+
+
+ 
+
+                <!--============= footer div start here ==========-->
+                <!-- Footer -->
+                
+
+
+
+<!--================================
+FOOTER NEW START
+=================================-->
+<footer class="sf" id="sf">
+    <div class="wrap sf-top">
+
+        <!-- 1. Brand / about / Ask AI / Follow us -->
+        <div class="sf-col sf-brand">
+                <a class="sf-logo" href="/">
+                        <img src="/Upload/Images/thumbnail/footer-logo.webp" alt="Hindalco">
+                </a>
+                    <div class="sf-about"><span class="semibold">An </span><a href="https://www.adityabirla.com/" target="_blank"><span class="semibold text-white">Aditya Birla Group</span></a><span class="semibold"> company</span> <span class="semibold">Hindalco</span> is one of the world's largest aluminium rolling and recycling companies, a global leader in copper, and a prominent player in specialty alumina and hydrates.</div>
+
+            <div class="sf-ai">
+                <h3 class="sf-cap">Ask AI for a summary of Hindalco</h3>
+                <div class="sf-tiles" data-footer="ai">
+                    <a href="https://chatgpt.com/?q=Give%20me%20a%20summary%20of%20Hindalco%20Industries%20Limited%20(https%3A%2F%2Fwww.hindalco.com)" target="_blank" rel="noopener" aria-label="Ask ChatGPT about Hindalco" title="ChatGPT"><img src="/assets/images/ai/openai.svg" alt=""></a>
+                    <a href="https://www.google.com/search?udm=50&amp;q=Give%20me%20a%20summary%20of%20Hindalco%20Industries%20Limited%20(https%3A%2F%2Fwww.hindalco.com)" target="_blank" rel="noopener" aria-label="Ask Google AI Mode about Hindalco" title="Google AI Mode"><img src="/assets/images/ai/googlegemini.svg" alt=""></a>
+                    <a href="https://www.perplexity.ai/search?q=Give%20me%20a%20summary%20of%20Hindalco%20Industries%20Limited%20(https%3A%2F%2Fwww.hindalco.com)" target="_blank" rel="noopener" aria-label="Ask Perplexity about Hindalco" title="Perplexity"><img src="/assets/images/ai/perplexity.svg" alt=""></a>
+                    <a href="https://claude.ai/new?q=Give%20me%20a%20summary%20of%20Hindalco%20Industries%20Limited%20(https%3A%2F%2Fwww.hindalco.com)" target="_blank" rel="noopener" aria-label="Ask Claude about Hindalco" title="Claude"><img src="/assets/images/ai/claude.svg" alt=""></a>
+                </div>
+            </div>
+
+                <div class="sf-follow">
+                    <h3 class="sf-cap">Follow us on</h3>
+                    <div class="sf-tiles" data-footer="social">
+                            <a href="https://www.facebook.com/HindalcoIndustries/" target="_blank" rel="noopener" aria-label="facebook" title="facebook">
+                                <img src="/Upload/Images/thumbnail/facebook-social.svg" alt="">
+                            </a>
+                            <a href="https://x.com/hindalco_world" target="_blank" rel="noopener" aria-label="twitter" title="twitter">
+                                <img src="/Upload/Images/thumbnail/twitter-social.svg" alt="">
+                            </a>
+                            <a href="https://in.linkedin.com/company/hindalcoindustrieslimited" target="_blank" rel="noopener" aria-label="linkedin" title="linkedin">
+                                <img src="/Upload/Images/thumbnail/linkedin-social.svg" alt="">
+                            </a>
+                            <a href="https://www.instagram.com/hindalcoworld/" target="_blank" rel="noopener" aria-label="instagram" title="instagram">
+                                <img src="/Upload/Images/thumbnail/instagram-social.svg" alt="">
+                            </a>
+                            <a href="https://www.youtube.com/@hindalcoindustries" target="_blank" rel="noopener" aria-label="youtube" title="youtube">
+                                <img src="/Upload/Images/thumbnail/youtube-social.svg" alt="">
+                            </a>
+                    </div>
+                </div>
+        </div>
+
+        <!-- 2. Quick links -->
+            <nav class="sf-col sf-nav" aria-label="Quick Links">
+                <h3 class="sf-cap">Quick Links</h3>
+                <ul class="sf-links" data-footer="quick-links">
+                        <li><a href="/businesses/aluminium">Aluminium</a></li>
+                        <li><a href="/industries">Industries</a></li>
+                        <li><a href="/about-us/leadership">Leadership</a></li>
+                        <li><a href="/about-us/legacy">Legacy</a></li>
+                        <li><a href="/businesses/copper">Copper</a></li>
+                        <li><a href="/businesses/specialty-alumina">Specialty Alumina</a></li>
+                        <li><a href="/about-us/innovation">Innovation</a></li>
+                        <li><a href="/sustainability/planet">Planet</a></li>
+                        <li><a href="/sustainability/people">People</a></li>
+                        <li><a href="/work-with-us/life-at-hindalco">Life @ Hindalco</a></li>
+                        <li><a href="/media/stories">Stories</a></li>
+                        <li><a href="/investors">Investors</a></li>
+                </ul>
+            </nav>
+
+        <!-- 3. Contact -->
+        <div class="sf-col sf-contactcol">
+            <h3 class="sf-cap">Contact Us</h3>
+            <ul class="sf-contact" data-footer="contact">
+                        <li data-icon="pin">
+                            <span class="sf-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 00-14 0c0 5.8 7 12 7 12z" /><circle cx="12" cy="10" r="2.5" /></svg></span>
+                            <span>Hindalco Industries Limited, 21st Floor, One Unity Center, Senapati Bapat Marg, Prabhadevi, Mumbai - 400013</span>
+                        </li>
+                        <li data-icon="cin">
+                            <span class="sf-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="M7 10h6M7 14h10" /></svg></span>
+                            <span><span class="sf-k">CIN</span>L27020MH1958PLC011238</span>
+                        </li>
+                        <li data-icon="tel">
+                            <span class="sf-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1.9.4 1.8.7 2.7a2 2 0 01-.5 2.1L8 9.8a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.4c.9.3 1.8.6 2.7.7a2 2 0 011.7 2z" /></svg></span>
+                            <span>
+                                <span class="sf-k">Tel</span>
+                            <a href="tel:+912269477000">91-22-6947-7000</a>
+ /                             <a href="tel:+912269477150">91-22-69477150</a>
+
+                            </span>
+                        </li>
+                        <li data-icon="email">
+                            <span class="sf-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="M3 7l9 6 9-6" /></svg></span>
+                            <span><span class="sf-k">Email</span><a href="mailto:hilinvestors@adityabirla.com">hilinvestors@adityabirla.com</a></span>
+                        </li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Our Brands strip -->
+        <div class="sf-brandrow">
+            <div class="wrap">
+                <p class="sf-brandlabel">Our Brands</p>
+                <div class="sf-brands">
+                    <div class="sf-brands-track" data-footer="brands">
+                            <a href="/our-brands/ecoedge-c">
+                                <img src="/Upload/Images/thumbnail/Eco-edge.svg" alt="Eco edge" title="Eco edge">
+                            </a>
+                            <a href="/our-brands/ecoedge-g">
+                                <img src="/Upload/Images/thumbnail/Eco-edge-G.svg" alt="ecoedge-g" title="ecoedge-g">
+                            </a>
+                            <a href="/our-brands/eternia">
+                                <img src="/Upload/Images/thumbnail/Eternia.svg" alt="Eternia" title="Eternia">
+                            </a>
+                            <a href="/our-brands/freshwrapp">
+                                <img src="/Upload/Images/thumbnail/Freshwrapp_Logo.svg" alt="Freshwrapp" title="Freshwrapp">
+                            </a>
+                            <a href="/our-brands/everlast">
+                                <img src="/Upload/Images/thumbnail/Hindalco-Everlast.svg" alt="Hindalco Everlast" title="Hindalco Everlast">
+                            </a>
+                            <a href="/our-brands/priztec">
+                                <img src="/Upload/Images/thumbnail/hindalco-priztex.svg" alt="Priztec" title="Priztec">
+                            </a>
+                        
+                            <a href="/our-brands/ecoedge-c" aria-hidden="true" tabindex="-1">
+                                <img src="/Upload/Images/thumbnail/Eco-edge.svg" alt="">
+                            </a>
+                            <a href="/our-brands/ecoedge-g" aria-hidden="true" tabindex="-1">
+                                <img src="/Upload/Images/thumbnail/Eco-edge-G.svg" alt="">
+                            </a>
+                            <a href="/our-brands/eternia" aria-hidden="true" tabindex="-1">
+                                <img src="/Upload/Images/thumbnail/Eternia.svg" alt="">
+                            </a>
+                            <a href="/our-brands/freshwrapp" aria-hidden="true" tabindex="-1">
+                                <img src="/Upload/Images/thumbnail/Freshwrapp_Logo.svg" alt="">
+                            </a>
+                            <a href="/our-brands/everlast" aria-hidden="true" tabindex="-1">
+                                <img src="/Upload/Images/thumbnail/Hindalco-Everlast.svg" alt="">
+                            </a>
+                            <a href="/our-brands/priztec" aria-hidden="true" tabindex="-1">
+                                <img src="/Upload/Images/thumbnail/hindalco-priztex.svg" alt="">
+                            </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    <!-- Bottom bar -->
+        <div class="sf-bot">
+            <div class="wrap">
+                <div>Copyright &copy; <span data-footer="year">2026</span> Hindalco Industries Ltd.</div>
+                <nav aria-label="Legal" data-footer="legal">
+                        <a href="/legal-disclaimer">Legal disclaimer</a>
+                        <a href="/beware-of-fraudulent-job-offers">Beware of fraudulent job offers</a>
+                        <a href="/data-privacy-policy">Data Privacy Policy</a>
+                        <a href="/sitemap">Sitemap</a>
+                </nav>
+                <a class="sf-credit" href="https://www.ticworks.com/" target="_blank" rel="noopener">TIC</a>
+            </div>
+        </div>
+</footer>
+<!--================================
+FOOTER NEW END
+=================================-->
+
+            </div>
+        </div>
+    </section>
+
+
+ 
+    <a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i class="fa-solid fa-chevron-up"></i></a>
+
+
+
+    <div class="gcode-div" id="gcode"></div>
+    
+
+
+    <!-- End Footer -->
+    <!--============= footer div end here ==========-->
+    <!--*************initialize jQuery Library *************-->
+    <script type="text/javascript" src="/assets/js/jquery.min.js"></script>
+    <script type="text/javascript" src="/assets/js/bootstrap.bundle.min.js"></script>
+
+    <!--*************Lazysizes*************-->
+    <script type="text/javascript" src="/assets/js/lazysizes.min.js" type="text/javascript"></script>
+
+    <!--*************GSAP*************-->
+    <script type="text/javascript" src="/assets/js/gsap.min.js"></script>
+    <Script type="text/javascript" src="/assets/js/ScrollTrigger.min.js"></Script>
+     <script type="text/javascript" src="/assets/js/ScrollToPlugin.min.js"></script>
+    <script type="text/javascript" src="/assets/js/lenis.min.js"></script>
+
+    
+    <script src="/assets/js/Search_script.js" type="text/javascript"></script>
+    
+
+
+ 
+    
+
+
+    <div id="consent-banner"></div>
+    <div id="teconsent">
+        <script type="text/javascript" async="async" src="https://consent.trustarc.com/v2/notice/f9qnju" nonce="hvmQGg3790usmHBVJQKmXA=="></script>
+    </div>
+
+
+    <script src="/assets/js/hindalco-header.js" type="text/javascript"></script>
+
+</body>
+</html>
